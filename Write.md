@@ -1,4 +1,4 @@
-# Say
+# Write
 `API.write()`
 
 `write` is basically just a better looking version of `print`, it gradually prints the content. Sort of like a "type" effect.
