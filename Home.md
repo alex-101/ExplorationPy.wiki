@@ -41,5 +41,3 @@ def Game(API):
     print("Thanks for playing my mission!")
 ```
 `Game` is passed a library of functions and values. You can view them on this wiki's pages.
-
-Thank you for putting up with my terrible terminology! Enjoy ExplorationPy.
